@@ -4,7 +4,8 @@
 * 李東熙
 * Lee Dong Hee
 ## Contact
-[[https://user-images.githubusercontent.com/110293813/181921567-bc433325-3ffb-4f46-bf08-0633990299e8.png|width=200px]]
+* [[https://user-images.githubusercontent.com/110293813/181921567-bc433325-3ffb-4f46-bf08-0633990299e8.png|width=200px]]
+* +8210-9809-7174
 ## Education
 ### [한국과학기술원 KAIST](https://www.kaist.ac.kr/) (2010-2015)
 * 주전공 Major\
